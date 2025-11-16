@@ -1,0 +1,54 @@
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+*.xcodeproj
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+*.xcworkspace
+*.xcuserstate
+*.moved-aside
+*.swp
+*~.nib
+
+# Build artifacts
+*.o
+*.lo
+*.la
+*.al
+.libs
+*.so
+*.dylib
+*.a
+
+# Testing
+.build/
+*.profdata
+*.profraw
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Installed agents and skills (optional, uncomment if you want to track them)
+# Agents/
+# Skills/

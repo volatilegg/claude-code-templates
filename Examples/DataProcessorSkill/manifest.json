@@ -1,0 +1,11 @@
+{
+  "id": "data-processor",
+  "name": "Data Processor Skill",
+  "description": "A skill for processing and transforming data",
+  "version": "1.0.0",
+  "type": "skill",
+  "entryPoint": "DataProcessorSkill.swift",
+  "dependencies": [],
+  "author": "AgentKit",
+  "repository": null
+}

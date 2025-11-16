@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agentkit": {
+      "command": "/usr/local/bin/mcp-server",
+      "args": [],
+      "env": {
+        "AGENTKIT_HOME": "${HOME}/.agentkit",
+        "AGENTKIT_LOG_LEVEL": "info"
+      }
+    }
+  }
+}

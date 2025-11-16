@@ -1,0 +1,14 @@
+{
+  "id": "data-analyzer",
+  "name": "Data Analyzer Agent",
+  "description": "An agent that reads CSV files and performs analysis",
+  "version": "1.0.0",
+  "type": "agent",
+  "entryPoint": "DataAnalyzerAgent.swift",
+  "dependencies": [
+    "file-reader",
+    "data-processor"
+  ],
+  "author": "AgentKit",
+  "repository": null
+}

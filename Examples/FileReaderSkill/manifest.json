@@ -1,0 +1,11 @@
+{
+  "id": "file-reader",
+  "name": "File Reader Skill",
+  "description": "A skill for reading and searching files",
+  "version": "1.0.0",
+  "type": "skill",
+  "entryPoint": "FileReaderSkill.swift",
+  "dependencies": [],
+  "author": "AgentKit",
+  "repository": null
+}
